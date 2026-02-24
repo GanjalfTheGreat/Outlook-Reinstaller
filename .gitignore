@@ -1,0 +1,6 @@
+# Debug / session logs (if script run from repo dir)
+debug-*.log
+# ODT setup.exe is large and from Microsoft - store elsewhere or document in README
+setup.exe
+# Local config overrides (if any)
+*.local.xml
